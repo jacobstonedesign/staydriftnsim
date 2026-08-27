@@ -9,7 +9,7 @@ export async function POST(req: Request) {
   }
 
   const { error } = await resend.emails.send({
-    from: 'StayDriftn Sim <contact@sim.staydriftn.com>',
+    from: 'StayDriftn Sim <contact@staydriftnsim.com>',
     to: [process.env.CONTACT_EMAIL!],
     replyTo: email,
     subject: `New contact from ${firstName}`,

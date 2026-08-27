@@ -3,7 +3,7 @@ import { MetadataRoute } from 'next'
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
-      url: 'https://sim.staydriftn.com',
+      url: 'https://staydriftnsim.com',
       lastModified: new Date(),
       changeFrequency: 'weekly',
       priority: 1,

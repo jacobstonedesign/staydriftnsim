@@ -31,14 +31,14 @@ export const metadata: Metadata = {
   title: 'StayDriftn Sim | Mobile Drift Sim Van — Okinawa, Japan',
   description: 'Strap into a professional drift sim rig inside our mobile Kei Van. Direct drive force feedback, load cell braking, and a custom Okinawa replica track. No licence, no experience needed.',
   keywords: ['drift sim', 'sim racing', 'Okinawa', 'Japan', 'mobile simulator', 'drift simulator van', 'staydriftn sim'],
-  metadataBase: new URL('https://sim.staydriftn.com'),
+  metadataBase: new URL('https://staydriftnsim.com'),
   alternates: {
     canonical: '/',
   },
   openGraph: {
     title: 'StayDriftn Sim | Mobile Drift Sim Van — Okinawa, Japan',
     description: 'Strap into a professional drift sim rig inside our mobile Kei Van. Direct drive force feedback, load cell braking, and a custom Okinawa replica track.',
-    url: 'https://sim.staydriftn.com',
+    url: 'https://staydriftnsim.com',
     siteName: 'StayDriftn Sim',
     images: [
       {
@@ -69,7 +69,7 @@ export default function RootLayout({
     '@type': 'SportsActivityLocation',
     name: 'StayDriftn Sim',
     description: 'Mobile drift simulator van in Okinawa. Professional sim rig sessions with pay-per-session, private bookings, and event/partnership packages.',
-    url: 'https://sim.staydriftn.com',
+    url: 'https://staydriftnsim.com',
     telephone: null,
     address: {
       '@type': 'PostalAddress',
@@ -81,7 +81,7 @@ export default function RootLayout({
       latitude: 26.4833,
       longitude: 127.9167,
     },
-    image: 'https://sim.staydriftn.com/images/og-image.png',
+    image: 'https://staydriftnsim.com/images/og-image.png',
     sameAs: ['https://www.instagram.com/staydriftn_sim'],
     priceRange: '¥¥',
   }

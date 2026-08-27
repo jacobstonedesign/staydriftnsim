@@ -35,8 +35,8 @@ export default function Sponsors() {
 
       <p className="fade-up text-white" style={{ fontFamily: 'var(--font-body)', fontSize: '18px' }}>
         Want to become a sponsor? Send us an email at{' '}
-        <a href="mailto:888@staydriftnsim.com" className="underline hover:text-[#e61660] transition-colors">
-          888@staydriftnsim.com
+        <a href="mailto:staydriftnsim@gmail.com" className="underline hover:text-[#e61660] transition-colors">
+          staydriftnsim@gmail.com
         </a>{' '}
         for more information
       </p>

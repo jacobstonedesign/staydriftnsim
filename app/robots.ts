@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://sim.staydriftn.com/sitemap.xml',
+    sitemap: 'https://staydriftnsim.com/sitemap.xml',
   }
 }

@@ -19,12 +19,17 @@ export default function Footer() {
 
             <div className="w-16 h-px lg:w-px lg:h-[60px] bg-black/20" />
 
-            <div className="flex items-center gap-3">
-              <img src="/icons/icon-instagram-footer.svg" alt="" width={40} height={40} />
+            <a
+              href="https://instagram.com/staydriftn_sim"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-3 hover:opacity-70 transition-opacity"
+            >
+              <img src="/icons/icon-instagram-footer.svg" alt="Instagram" width={40} height={40} />
               <p style={{ fontFamily: 'var(--font-display)', fontSize: '32px', letterSpacing: '0.5px', color: '#000' }}>
                 @STAYDRIFTN_SIM
               </p>
-            </div>
+            </a>
 
             <div className="w-16 h-px lg:w-px lg:h-[60px] bg-black/20" />
 
