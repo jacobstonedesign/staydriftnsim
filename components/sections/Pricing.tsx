@@ -2,8 +2,8 @@ const tiers = [
   {
     name: 'Pay Per Session',
     blurb: 'Show up, strap in, send it. Pay for your session on the day - no booking required. Available when you see our van at events and appearances.',
-    price: '¥1,500',
-    unit: 'For 10 mins playtime',
+    price: '¥1,000',
+    unit: 'For 5 mins playtime',
     features: [
       'Full access to the sim rig',
       'Coaching available',
