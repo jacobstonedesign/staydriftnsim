@@ -1,0 +1,161 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/forms";
+
+@theme {
+  --color-pink-accent: #e61660;
+  --color-cyan-accent: #00d9ff;
+  --font-heading: "Barlow Condensed", sans-serif;
+  --font-display: "Bebas Neue", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  background: #000000;
+  color: #ffffff;
+  font-family: var(--font-body);
+}
+
+/* Graph paper / grid background for light + dark sections (from Figma export) */
+.grid-paper-white {
+  background-color: #ffffff;
+  background-image: url("/images/bg-grid-main-white.svg");
+  background-repeat: repeat-x;
+  background-position: top left;
+  background-size: auto 100%;
+}
+
+.grid-paper-black {
+  background-color: #000000;
+  background-image: url("/images/bg-grid-main-black.svg");
+  background-repeat: repeat-x;
+  background-position: top left;
+  background-size: auto 100%;
+}
+
+.grid-paper-drift-anywhere {
+  background-color: #000000;
+  background-image: url("/images/bg-drift-anywhere.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.grid-paper-thesetup {
+  background-color: #ffffff;
+  background-image: url("/images/bg-thesetup.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+/* Section title styles */
+.section-title {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-style: italic;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Buttons — matching Figma exactly */
+.btn-pink {
+  background-color: #e61660;
+  color: #ffffff;
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 18px;
+  border-radius: 8px;
+  box-shadow: 0px 0px 20px 0px rgba(230, 22, 96, 0.5);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.btn-pink:hover {
+  opacity: 0.9;
+}
+
+.btn-cyan {
+  background-color: #00d9ff;
+  color: #000000;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 18px;
+  border-radius: 8px;
+  box-shadow: 0px 0px 40px 0px rgba(0, 217, 255, 0.4);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.btn-cyan:hover {
+  opacity: 0.9;
+}
+
+.btn-white {
+  background-color: #ffffff;
+  color: #000000;
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 14px;
+  border-radius: 8px;
+  box-shadow: 0px 0px 20px 0px rgba(230, 22, 96, 0.5);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+.btn-white:hover {
+  opacity: 0.9;
+}
+
+/* Accordion animation */
+.accordion-content {
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+/* Scroll fade-up reveal */
+.fade-up {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.fade-up.in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Hero word stagger */
+@keyframes heroWordIn {
+  from { opacity: 0; transform: translateY(36px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.hero-word {
+  display: inline-block;
+  opacity: 0;
+  animation: heroWordIn 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.hero-fade {
+  opacity: 0;
+  animation: heroWordIn 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Sticker slow spin */
+@keyframes spinSlow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+.sticker-spin {
+  animation: spinSlow 25s linear infinite;
+}
