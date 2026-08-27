@@ -1,7 +1,7 @@
 const tiers = [
   {
     name: 'Pay Per Session',
-    blurb: 'Show up, strap in, send it. Pay for your session on the day — no booking required. Available when you see our van at events and appearances.',
+    blurb: 'Show up, strap in, send it. Pay for your session on the day - no booking required. Available when you see our van at events and appearances.',
     price: '¥1,500',
     unit: 'For 10 mins playtime',
     features: [
@@ -19,7 +19,7 @@ const tiers = [
   },
   {
     name: 'Private Booking',
-    blurb: "Want the van at your place? We'll come to you. Flat rate covers a set number of hours with unlimited sessions for your group — perfect for birthdays, garden parties, or private gatherings. Get in touch with your date and location for a quote.",
+    blurb: "Want the van at your place? We'll come to you. Flat rate covers a set number of hours with unlimited sessions for your group - perfect for birthdays, garden parties, or private gatherings. Get in touch with your date and location for a quote.",
     price: '¥10,000',
     unit: 'per hour',
     features: [

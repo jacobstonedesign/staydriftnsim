@@ -1,9 +1,17 @@
 'use client'
 
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 
 export default function Nav() {
   const [mobileOpen, setMobileOpen] = useState(false)
+  const [scrolled, setScrolled] = useState(false)
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 40)
+    onScroll()
+    window.addEventListener('scroll', onScroll, { passive: true })
+    return () => window.removeEventListener('scroll', onScroll)
+  }, [])
 
   return (
     <nav className="fixed top-0 z-50 w-full bg-[#0a0a0a] border-b-[3px] border-[#e61660]" style={{ overflow: 'visible' }}>
@@ -32,6 +40,7 @@ export default function Nav() {
                 alt="STAYDRIFTN SIM"
                 width={201}
                 height={118}
+                className={`transition-all duration-300 ${scrolled ? 'w-[130px] h-[76px] lg:w-[201px] lg:h-[118px]' : 'w-[201px] h-[118px]'}`}
                 style={{ display: 'block' }}
               />
             </a>

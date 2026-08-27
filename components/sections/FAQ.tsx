@@ -13,7 +13,7 @@ const faqs = [
   },
   {
     q: 'Can you come to our event?',
-    a: "Yes — the van travels to drift days, car meets, and festivals across Okinawa. Check out our Events/Partnerships package or get in touch with your date and location.",
+    a: "Yes - the van travels to drift days, car meets, and festivals across Okinawa. Check out our Events/Partnerships package or get in touch with your date and location.",
   },
   {
     q: 'Is it suitable for kids?',
@@ -25,7 +25,7 @@ const faqs = [
   },
   {
     q: 'Where are you based?',
-    a: "We're based in Okinawa, Japan. The sim is mobile — inside a fully kitted Kei Van — so we can bring it to you or you can catch us at events around the island.",
+    a: "We're based in Okinawa, Japan. The sim is mobile - inside a fully kitted Kei Van - so we can bring it to you or you can catch us at events around the island.",
   },
   {
     q: 'How realistic is it compared to a real drift car?',
@@ -33,7 +33,7 @@ const faqs = [
   },
   {
     q: 'How do I book?',
-    a: "Pay-per-session doesn't need a booking — just show up when you see the van. For private bookings or events, send us a message through the contact form below with your date and location.",
+    a: "Pay-per-session doesn't need a booking - just show up when you see the van. For private bookings or events, send us a message through the contact form below with your date and location.",
   },
 ]
 

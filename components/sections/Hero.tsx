@@ -121,8 +121,8 @@ export default function Hero() {
 
       {/* Scroll indicator */}
       <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1" style={{ zIndex: 6 }}>
-        <span className="text-white/60 uppercase tracking-[3px]" style={{ fontFamily: 'var(--font-body)', fontSize: '10px' }}>SCROLL</span>
-        <div className="text-white/70 animate-bounce">
+        <span className="text-white uppercase tracking-[3px]" style={{ fontFamily: 'var(--font-body)', fontSize: '10px' }}>SCROLL</span>
+        <div className="text-white animate-bounce">
           <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round">
             <path d="M7 10l5 5 5-5" />
           </svg>

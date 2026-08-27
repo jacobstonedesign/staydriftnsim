@@ -28,7 +28,7 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  title: 'StayDriftn Sim | Mobile Drift Sim Van — Okinawa, Japan',
+  title: 'StayDriftn Sim | Mobile Drift Sim Van - Okinawa, Japan',
   description: 'Strap into a professional drift sim rig inside our mobile Kei Van. Direct drive force feedback, load cell braking, and a custom Okinawa replica track. No licence, no experience needed.',
   keywords: ['drift sim', 'sim racing', 'Okinawa', 'Japan', 'mobile simulator', 'drift simulator van', 'staydriftn sim'],
   metadataBase: new URL('https://staydriftnsim.com'),
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     canonical: '/',
   },
   openGraph: {
-    title: 'StayDriftn Sim | Mobile Drift Sim Van — Okinawa, Japan',
+    title: 'StayDriftn Sim | Mobile Drift Sim Van - Okinawa, Japan',
     description: 'Strap into a professional drift sim rig inside our mobile Kei Van. Direct drive force feedback, load cell braking, and a custom Okinawa replica track.',
     url: 'https://staydriftnsim.com',
     siteName: 'StayDriftn Sim',
@@ -45,7 +45,7 @@ export const metadata: Metadata = {
         url: '/images/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'StayDriftn Sim — Mobile Drift Sim Van, Okinawa Japan',
+        alt: 'StayDriftn Sim - Mobile Drift Sim Van, Okinawa Japan',
       },
     ],
     locale: 'en_US',
@@ -53,7 +53,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'StayDriftn Sim | Mobile Drift Sim Van — Okinawa, Japan',
+    title: 'StayDriftn Sim | Mobile Drift Sim Van - Okinawa, Japan',
     description: 'Strap into a professional drift sim rig inside our mobile Kei Van. Direct drive force feedback, load cell braking, and a custom Okinawa replica track.',
     images: ['/images/og-image.png'],
   },
