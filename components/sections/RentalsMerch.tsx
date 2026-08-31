@@ -27,17 +27,10 @@ export default function RentalsMerch() {
         <div className="fade-up relative h-[340px] lg:h-auto" style={{ transitionDelay: '0.1s' }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/rentals-nissan.png"
-            alt="StayDriftn rental car"
-            className="absolute left-0 w-[85%] object-contain"
-            style={{ bottom: '-84px' }}
-          />
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="/images/rentals-gloves.png"
-            alt="StayDriftn merch gloves"
-            className="absolute right-0 top-0 w-[58%] object-contain"
-            style={{ transform: 'rotate(-6deg)' }}
+            src="/images/lock-up-rentals.png"
+            alt="StayDriftn rental car and merch gloves"
+            className="absolute right-0 w-full object-contain"
+            style={{ bottom: '-84px', objectPosition: 'right bottom' }}
           />
         </div>
       </div>
