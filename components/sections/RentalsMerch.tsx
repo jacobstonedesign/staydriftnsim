@@ -30,7 +30,7 @@ export default function RentalsMerch() {
             src="/images/rentals-nissan.png"
             alt="StayDriftn rental car"
             className="absolute left-0 w-[85%] object-contain"
-            style={{ bottom: '-96px' }}
+            style={{ bottom: '-84px' }}
           />
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
