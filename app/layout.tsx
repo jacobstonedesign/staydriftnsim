@@ -70,7 +70,6 @@ export default function RootLayout({
     name: 'StayDriftn Sim',
     description: 'Mobile drift simulator van in Okinawa. Professional sim rig sessions with pay-per-session, private bookings, and event/partnership packages.',
     url: 'https://staydriftnsim.com',
-    telephone: null,
     address: {
       '@type': 'PostalAddress',
       addressLocality: 'Okinawa',
