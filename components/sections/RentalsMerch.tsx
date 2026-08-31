@@ -1,8 +1,8 @@
 export default function RentalsMerch() {
   return (
-    <section className="grid-paper-thesetup relative py-24 px-6 lg:px-16 overflow-hidden">
+    <section className="grid-paper-thesetup relative pt-24 px-6 lg:px-16 overflow-hidden">
       <div className="relative max-w-[1400px] mx-auto grid lg:grid-cols-2 gap-12 lg:items-stretch">
-        <div className="fade-up text-center lg:text-left">
+        <div className="fade-up text-center lg:text-left pb-24 flex flex-col justify-center">
           <h2
             className="section-title text-black mb-6 text-[48px] leading-[52px] lg:text-[72px] lg:leading-[72px]"
             style={{ letterSpacing: '3.6px' }}
@@ -29,8 +29,8 @@ export default function RentalsMerch() {
           <img
             src="/images/lock-up-rentals.png"
             alt="StayDriftn rental car and merch gloves"
-            className="absolute right-0 w-full object-contain"
-            style={{ bottom: '-84px', objectPosition: 'right bottom' }}
+            className="absolute right-0 bottom-0 w-full object-contain"
+            style={{ objectPosition: 'right bottom' }}
           />
         </div>
       </div>
