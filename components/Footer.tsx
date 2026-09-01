@@ -47,7 +47,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-black/20 py-5 flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-8">
-          <p style={{ fontFamily: 'var(--font-body)', fontSize: '18px', fontWeight: 700, color: '#000' }}>
+          <p className="text-center" style={{ fontFamily: 'var(--font-body)', fontSize: '18px', fontWeight: 700, color: '#000' }}>
             © STAYDRIFTN SIM 2026 all rights reserved
           </p>
           <div className="flex gap-6" style={{ fontFamily: 'var(--font-body)', fontSize: '18px', fontWeight: 500, color: '#000' }}>

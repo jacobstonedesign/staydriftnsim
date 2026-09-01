@@ -40,17 +40,17 @@ body {
 .grid-paper-drift-anywhere {
   background-color: #000000;
   background-image: url("/images/bg-drift-anywhere.png");
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
+  background-repeat: repeat;
+  background-position: top center;
+  background-size: 1568px 886px;
 }
 
 .grid-paper-thesetup {
   background-color: #ffffff;
   background-image: url("/images/bg-thesetup.png");
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover;
+  background-repeat: repeat;
+  background-position: top center;
+  background-size: 1568px 1772px;
 }
 
 /* Section title styles */
@@ -128,12 +128,21 @@ body {
 /* Scroll fade-up reveal */
 .fade-up {
   opacity: 0;
-  transform: translateY(28px);
+  transform: translateY(28px) scale(0.97);
   transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
 }
 .fade-up.in-view {
   opacity: 1;
-  transform: translateY(0);
+  transform: translateY(0) scale(1);
+}
+
+/* Subtle pulsing glow for primary CTAs, most noticeable on mobile */
+@keyframes ctaPulse {
+  0%, 100% { box-shadow: 0px 0px 20px 0px rgba(230, 22, 96, 0.5); }
+  50% { box-shadow: 0px 0px 32px 6px rgba(230, 22, 96, 0.7); }
+}
+.btn-pink-pulse {
+  animation: ctaPulse 2.6s ease-in-out infinite;
 }
 
 /* Hero word stagger */

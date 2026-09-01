@@ -11,11 +11,16 @@ export default function Hero() {
         />
         <div
           className="absolute inset-0"
-          style={{ background: 'linear-gradient(180deg, rgba(255,255,255,0.4) 24%, rgba(0,0,0,0.4) 41%, rgba(0,0,0,0.4) 73%, rgba(128,128,128,0.4) 81.5%, rgba(255,255,255,0.4) 100%)' }}
+          style={{ background: 'linear-gradient(180deg, rgba(255,255,255,0.4) 24%, rgba(0,0,0,0.4) 41%, rgba(0,0,0,0.4) 73%, rgba(0,0,0,0.55) 81.5%, rgba(0,0,0,0.65) 100%)' }}
         />
         <div
           className="absolute inset-0"
           style={{ background: 'linear-gradient(30.95deg, rgba(0,217,255,0.1) 0%, rgba(0,0,0,0) 50%, rgba(230,22,96,0.12) 100%)' }}
+        />
+        {/* Localized scrim so the van's own livery/decals don't compete with the credit line + button */}
+        <div
+          className="absolute inset-0"
+          style={{ background: 'linear-gradient(180deg, rgba(0,0,0,0) 38%, rgba(0,0,0,0.82) 48%, rgba(0,0,0,0.82) 92%, rgba(0,0,0,0) 100%)' }}
         />
       </div>
 
@@ -40,7 +45,7 @@ export default function Hero() {
       </div>
 
       {/* Top ribbon stripe (mobile) — wrapper 361px, piece A 261px, piece B 262px offset 98px */}
-      <div className="lg:hidden absolute top-0 left-1/2 -translate-x-1/2 pointer-events-none" style={{ zIndex: 5, width: '92vw', maxWidth: '361px', height: '37px' }}>
+      <div className="lg:hidden absolute top-0 left-0 pointer-events-none" style={{ zIndex: 5, width: '92vw', maxWidth: '361px', height: '37px' }}>
         <div className="relative w-full h-full">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/images/hero-corner-mobile-a.svg" alt="" className="absolute top-0 left-0" style={{ width: '72%' }} />
@@ -50,7 +55,7 @@ export default function Hero() {
       </div>
 
       {/* Bottom ribbon stripe (mobile, mirrored) */}
-      <div className="lg:hidden absolute bottom-14 left-1/2 -translate-x-1/2 pointer-events-none" style={{ zIndex: 5, width: '92vw', maxWidth: '361px', height: '37px', transform: 'translateX(-50%) rotate(180deg)' }}>
+      <div className="lg:hidden absolute bottom-14 left-0 pointer-events-none" style={{ zIndex: 5, width: '92vw', maxWidth: '361px', height: '37px', transform: 'rotate(180deg)' }}>
         <div className="relative w-full h-full">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/images/hero-corner-mobile-a.svg" alt="" className="absolute top-0 left-0" style={{ width: '72%' }} />
@@ -63,7 +68,7 @@ export default function Hero() {
       <div className="relative z-10 flex flex-col items-center px-4 max-w-5xl mx-auto w-full" style={{ marginTop: '-40px' }}>
         <p
           className="hero-fade text-white text-center mb-5 font-black text-[30px] lg:text-[32px]"
-          style={{ fontFamily: 'var(--font-body)', letterSpacing: '1px', textShadow: '0px 2px 0px black', animationDelay: '0.05s' }}
+          style={{ fontFamily: 'var(--font-body)', letterSpacing: '1px', textShadow: '0px 2px 0px black', animationDelay: '0.05s', lineBreak: 'strict' }}
         >
           沖縄移動式ドリフトシミュレーター
         </p>
@@ -72,19 +77,20 @@ export default function Hero() {
           className="font-bold italic uppercase text-white text-center mb-8"
           style={{
             fontFamily: 'var(--font-heading)',
-            fontSize: 'clamp(4rem, 8.5vw, 100px)',
+            fontSize: 'clamp(2.75rem, 9vw, 100px)',
             lineHeight: 0.92,
             letterSpacing: '7.44px',
             textShadow: '0px 4px 0px black',
           }}
         >
-          {['MOBILE', 'DRIFT', 'SIM'].map((word, i, arr) => (
-            <span key={word}>
-              <span className="hero-word" style={{ animationDelay: `${0.1 + i * 0.06}s` }}>{word}</span>
-              {i < arr.length - 1 ? ' ' : ''}
-            </span>
-          ))}
-          <br className="hidden lg:block" />
+          <span className="lg:block">
+            {['MOBILE', 'DRIFT', 'SIM'].map((word, i) => (
+              <span key={word}>
+                <span className="hero-word" style={{ animationDelay: `${0.1 + i * 0.06}s` }}>{word}</span>
+                {' '}
+              </span>
+            ))}
+          </span>
           {['VAN', 'IN', 'OKINAWA'].map((word, i, arr) => (
             <span key={'b-' + word}>
               <span className="hero-word" style={{ animationDelay: `${0.28 + i * 0.06}s` }}>{word}</span>
@@ -111,7 +117,7 @@ export default function Hero() {
 
         <a
           href="#contact"
-          className="hero-fade btn-pink inline-flex"
+          className="hero-fade btn-pink btn-pink-pulse inline-flex"
           style={{ fontFamily: 'var(--font-body)', height: '60px', width: '260px', animationDelay: '0.6s' }}
         >
           BOOK A SESSION

@@ -44,7 +44,7 @@ export default function ExclusiveMap() {
             src="/images/exclusive-map-photo.jpg"
             alt="Exclusive Okinawa Multifield track replica in Assetto Corsa"
             className="absolute inset-0 w-full h-full object-cover"
-            style={{ objectPosition: 'left center' }}
+            style={{ objectPosition: '35% center' }}
           />
         </div>
       </div>

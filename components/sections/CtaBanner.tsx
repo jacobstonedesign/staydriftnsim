@@ -11,7 +11,7 @@ export default function CtaBanner() {
           <br />
           FOR DRIFTERS.
         </h2>
-        <p className="text-white mb-10" style={{ fontFamily: 'var(--font-body)', fontSize: '20px' }}>
+        <p className="text-white mb-10 max-w-[80%] mx-auto lg:max-w-none" style={{ fontFamily: 'var(--font-body)', fontSize: '20px' }}>
           Book your private session or event today.
         </p>
         <a href="#contact" className="btn-pink inline-flex" style={{ fontFamily: 'var(--font-body)', height: '60px', width: '283px' }}>

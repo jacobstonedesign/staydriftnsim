@@ -1,8 +1,8 @@
 export default function RentalsMerch() {
   return (
     <section className="grid-paper-thesetup relative pt-24 px-6 lg:px-16 overflow-hidden">
-      <div className="relative max-w-[1400px] mx-auto grid lg:grid-cols-2 gap-12 lg:items-stretch">
-        <div className="fade-up text-center lg:text-left pb-24 flex flex-col justify-center">
+      <div className="relative max-w-[1400px] mx-auto grid lg:grid-cols-2 gap-2 lg:gap-12 lg:items-stretch">
+        <div className="fade-up text-center lg:text-left pb-6 lg:pb-24 flex flex-col items-center lg:items-start justify-center">
           <h2
             className="section-title text-black mb-6 text-[48px] leading-[52px] lg:text-[72px] lg:leading-[72px]"
             style={{ letterSpacing: '3.6px' }}
@@ -24,12 +24,12 @@ export default function RentalsMerch() {
           </a>
         </div>
 
-        <div className="fade-up relative h-[340px] lg:h-auto" style={{ transitionDelay: '0.1s' }}>
+        <div className="fade-up relative aspect-[1575/1179] lg:aspect-auto lg:h-auto" style={{ transitionDelay: '0.1s' }}>
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src="/images/lock-up-rentals.png"
             alt="StayDriftn rental car and merch gloves"
-            className="absolute right-0 bottom-0 w-full object-contain"
+            className="absolute right-0 bottom-0 w-full h-full lg:h-auto object-contain"
             style={{ objectPosition: 'right bottom' }}
           />
         </div>

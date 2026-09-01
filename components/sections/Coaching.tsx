@@ -12,7 +12,7 @@ export default function Coaching() {
       <div className="flex flex-col lg:flex-row-reverse lg:items-stretch">
         <div className="fade-up text-center lg:text-left py-24 px-6 lg:pr-16 lg:pl-12 lg:w-[58%] flex flex-col justify-center min-w-0">
           <p
-            className="font-bold mb-4 text-center lg:text-left text-[18px]"
+            className="font-bold mb-4 text-center lg:text-left text-[18px] max-w-[80%] mx-auto lg:max-w-none lg:mx-0"
             style={{ fontFamily: 'var(--font-body)', color: '#e61660' }}
           >
             LEARN TO DRIFT, OR IMPROVE YOUR SKILLS
