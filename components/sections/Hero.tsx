@@ -19,44 +19,28 @@ export default function Hero() {
         />
       </div>
 
-      {/* Top-left racing stripe (desktop) — wrapper 527px, piece A 381px, piece B 382px offset 143px */}
+      {/* Top-left racing stripe (desktop) */}
       <div className="hidden lg:block absolute top-0 left-0 pointer-events-none" style={{ zIndex: 5, width: '527px', height: '54px' }}>
-        <div className="relative w-full h-full">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/hero-corner-tl-a.svg" alt="" className="absolute top-0 left-0" style={{ width: '381px' }} />
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/hero-corner-tl-b.svg" alt="" className="absolute top-0" style={{ left: '143px', width: '382px' }} />
-        </div>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/images/hero-corner-desktop.svg" alt="" style={{ width: '526px' }} />
       </div>
 
       {/* Bottom-right racing stripe (desktop, mirrored) */}
       <div className="hidden lg:block absolute bottom-0 right-0 pointer-events-none" style={{ zIndex: 5, width: '527px', height: '54px', transform: 'scaleX(-1)' }}>
-        <div className="relative w-full h-full">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/hero-corner-tl-a.svg" alt="" className="absolute bottom-0 left-0" style={{ width: '381px' }} />
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/hero-corner-tl-b.svg" alt="" className="absolute bottom-0" style={{ left: '143px', width: '382px' }} />
-        </div>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/images/hero-corner-desktop.svg" alt="" style={{ width: '526px' }} />
       </div>
 
-      {/* Top ribbon stripe (mobile) — wrapper 361px, piece A 261px, piece B 262px offset 98px */}
+      {/* Top ribbon stripe (mobile) */}
       <div className="lg:hidden absolute top-0 left-0 pointer-events-none" style={{ zIndex: 5, width: '92vw', maxWidth: '361px', height: '37px' }}>
-        <div className="relative w-full h-full">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/hero-corner-mobile-a.svg" alt="" className="absolute top-0 left-0" style={{ width: '72%' }} />
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/hero-corner-mobile-b.svg" alt="" className="absolute top-0" style={{ left: '27.1%', width: '72.6%' }} />
-        </div>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/images/hero-corner-mobile.svg" alt="" style={{ width: '100%' }} />
       </div>
 
       {/* Bottom ribbon stripe (mobile, mirrored) */}
       <div className="lg:hidden absolute bottom-0 left-0 pointer-events-none" style={{ zIndex: 5, width: '92vw', maxWidth: '361px', height: '37px', transform: 'scaleY(-1)' }}>
-        <div className="relative w-full h-full">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/hero-corner-mobile-a.svg" alt="" className="absolute top-0 left-0" style={{ width: '72%' }} />
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/hero-corner-mobile-b.svg" alt="" className="absolute top-0" style={{ left: '27.1%', width: '72.6%' }} />
-        </div>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/images/hero-corner-mobile.svg" alt="" style={{ width: '100%' }} />
       </div>
 
       {/* Content */}

@@ -1,0 +1,12 @@
+<svg overflow="visible" style="display: block;" width="525.784" height="54.2113" viewBox="0 0 525.784 54.2113" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Piece A">
+<path d="M133.249 54.2113H0V0H331.756L301.918 30.1235H147.156L133.249 54.2113Z" fill="#E61660"/>
+<path d="M351.25 0L322.319 30.1235H351.25L381.373 0H351.25Z" fill="#E61660"/>
+</g>
+<g id="Piece B" transform="translate(143,0)">
+<path d="M227.228 31.055L253.829 0.681758H277.95L253.829 31.055H227.228Z" fill="#E61660"/>
+<path d="M270.779 31.055L297.38 0.681758H321.501L297.38 31.055H270.779Z" fill="#E61660"/>
+<path d="M316.48 31.055L343.081 0.681758H367.202L343.081 31.055H316.48Z" fill="#E61660"/>
+<path d="M0 38.9534H354.848L381.967 0.577107" stroke="#E61660" stroke-width="2"/>
+</g>
+</svg>
