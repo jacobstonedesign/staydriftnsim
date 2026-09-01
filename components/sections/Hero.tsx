@@ -17,11 +17,6 @@ export default function Hero() {
           className="absolute inset-0"
           style={{ background: 'linear-gradient(30.95deg, rgba(0,217,255,0.1) 0%, rgba(0,0,0,0) 50%, rgba(230,22,96,0.12) 100%)' }}
         />
-        {/* Localized scrim so the van's own livery/decals don't compete with the credit line + button */}
-        <div
-          className="absolute inset-0"
-          style={{ background: 'linear-gradient(180deg, rgba(0,0,0,0) 40%, rgba(0,0,0,0.35) 58%, rgba(0,0,0,0.35) 82%, rgba(0,0,0,0) 96%)' }}
-        />
       </div>
 
       {/* Top-left racing stripe (desktop) — wrapper 527px, piece A 381px, piece B 382px offset 143px */}
