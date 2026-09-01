@@ -31,8 +31,8 @@ export default function Nav() {
             </a>
           </div>
 
-          {/* Center logo — overlaps navbar into hero */}
-          <div className="absolute left-1/2 -translate-x-1/2 flex-shrink-0 z-[60]" style={{ top: '24px', overflow: 'visible' }}>
+          {/* Center logo — vertically centered in the nav bar */}
+          <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 flex-shrink-0 z-[60]" style={{ overflow: 'visible' }}>
             <a href="#">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img

@@ -55,7 +55,7 @@ export default function Hero() {
       </div>
 
       {/* Bottom ribbon stripe (mobile, mirrored) */}
-      <div className="lg:hidden absolute bottom-14 left-0 pointer-events-none" style={{ zIndex: 5, width: '92vw', maxWidth: '361px', height: '37px', transform: 'rotate(180deg)' }}>
+      <div className="lg:hidden absolute bottom-14 left-0 pointer-events-none" style={{ zIndex: 5, width: '92vw', maxWidth: '361px', height: '37px', transform: 'scaleY(-1)' }}>
         <div className="relative w-full h-full">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/images/hero-corner-mobile-a.svg" alt="" className="absolute top-0 left-0" style={{ width: '72%' }} />
