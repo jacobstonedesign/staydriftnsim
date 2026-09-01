@@ -31,8 +31,8 @@ export default function Nav() {
             </a>
           </div>
 
-          {/* Center logo — vertically centered in the nav bar */}
-          <div className="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 flex-shrink-0 z-[60]" style={{ overflow: 'visible' }}>
+          {/* Center logo — full size overhangs below the bar, scrolled/small size sits centered within it */}
+          <div className="absolute left-1/2 -translate-x-1/2 flex-shrink-0 z-[60]" style={{ top: scrolled ? '12px' : '24px', overflow: 'visible' }}>
             <a href="#">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
