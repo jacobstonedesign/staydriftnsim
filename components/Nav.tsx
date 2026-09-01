@@ -19,7 +19,7 @@ export default function Nav() {
         <div className="flex items-center justify-between h-[100px]" style={{ overflow: 'visible' }}>
 
           {/* Left nav */}
-          <div className="hidden lg:flex items-center gap-7 flex-1">
+          <div className="hidden lg:flex items-center gap-2 xl:gap-5 2xl:gap-7 flex-1 lg:pr-[90px] xl:pr-[200px] 2xl:pr-[210px]">
             <a href="#the-experience" className="text-white text-[16px] font-medium uppercase tracking-[0.35px] hover:text-[#e61660] transition-colors whitespace-nowrap" style={{ fontFamily: 'var(--font-body)' }}>
               The Experience
             </a>
@@ -31,8 +31,8 @@ export default function Nav() {
             </a>
           </div>
 
-          {/* Center logo — full size overhangs below the bar, scrolled/small size sits centered within it */}
-          <div className="absolute left-1/2 -translate-x-1/2 flex-shrink-0 z-[60]" style={{ top: scrolled ? '12px' : '24px', overflow: 'visible' }}>
+          {/* Center logo — full size overhangs below the bar, scrolled/small size sits centered within it. Position only shifts on mobile, where the logo actually shrinks; desktop always stays at top-[24px]. */}
+          <div className={`absolute left-1/2 -translate-x-1/2 flex-shrink-0 z-[60] ${scrolled ? 'top-[12px] lg:top-[24px]' : 'top-[24px]'}`} style={{ overflow: 'visible' }}>
             <a href="#">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
@@ -47,7 +47,7 @@ export default function Nav() {
           </div>
 
           {/* Right nav */}
-          <div className="hidden lg:flex items-center gap-7 flex-1 justify-end">
+          <div className="hidden lg:flex items-center gap-2 xl:gap-5 2xl:gap-7 flex-1 lg:pl-[90px] xl:pl-[200px] 2xl:pl-[210px] justify-end">
             <a href="#pricing" className="text-white text-[16px] font-medium uppercase tracking-[0.35px] hover:text-[#e61660] transition-colors whitespace-nowrap" style={{ fontFamily: 'var(--font-body)' }}>
               Pricing
             </a>
@@ -66,13 +66,15 @@ export default function Nav() {
             >
               <img src="/icons/icon-instagram.svg" alt="Instagram" width={24} height={24} />
             </a>
-            <a
-              href="#contact"
-              className="btn-white whitespace-nowrap"
-              style={{ paddingLeft: '32px', paddingRight: '32px', height: '36px', fontSize: '14px', fontWeight: 600 }}
-            >
-              BOOK NOW
-            </a>
+            <div className="hidden min-[1400px]:block">
+              <a
+                href="#contact"
+                className="btn-white whitespace-nowrap"
+                style={{ paddingLeft: '32px', paddingRight: '32px', height: '36px', fontSize: '14px', fontWeight: 600 }}
+              >
+                BOOK NOW
+              </a>
+            </div>
           </div>
 
           {/* Mobile hamburger */}
