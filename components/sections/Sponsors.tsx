@@ -1,7 +1,6 @@
 const logos = [
   { src: '/images/sponsor-1-crop.png', alt: 'FBM - First Body Miyazato, Okinawa Professional Garage Shop' },
   { src: '/images/sponsor-2-crop.png', alt: 'Powered by I.D.R - Ichiban Dori Racing' },
-  { src: '/images/sponsor-okidoki.png', alt: 'Okidoki Decals' },
   { src: '/images/sponsor-4-crop.png', alt: 'Okinawa Auto Spa' },
   { src: '/images/sponsor-5-crop.jpg', alt: 'Ishikawa Kaitai' },
 ]
@@ -28,7 +27,7 @@ export default function Sponsors() {
             key={i}
             src={logo.src}
             alt={logo.alt}
-            className={`w-auto object-contain ${logo.src.includes('okidoki') || logo.src.includes('sponsor-5') ? 'h-[55px]' : 'h-[90px]'}`}
+            className={`w-auto object-contain ${logo.src.includes('sponsor-5') ? 'h-[55px]' : 'h-[90px]'}`}
           />
         ))}
       </div>
