@@ -3,7 +3,7 @@ const tiers = [
     name: 'Pay Per Session',
     blurb: 'Show up, strap in, send it. Pay for your session on the day - no booking required. Available when you see our van at events and appearances.',
     price: '¥1,000',
-    unit: 'For 5 mins playtime',
+    unit: 'For 7 mins playtime',
     features: [
       'Full access to the sim rig',
       'Coaching available',
@@ -13,7 +13,7 @@ const tiers = [
       'No booking required - pay on the day',
       'Leaderboards and challenges',
       'Photo/video opportunities',
-      'Suitable for all ages and experience levels',
+      'Suitable for all experience levels (120cm min. height)',
     ],
     cta: null,
   },

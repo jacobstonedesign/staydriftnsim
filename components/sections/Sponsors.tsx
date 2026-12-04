@@ -3,6 +3,7 @@ const logos = [
   { src: '/images/sponsor-2-crop.png', alt: 'Powered by I.D.R - Ichiban Dori Racing' },
   { src: '/images/sponsor-4-crop.png', alt: 'Okinawa Auto Spa' },
   { src: '/images/sponsor-5-crop.jpg', alt: 'Ishikawa Kaitai' },
+  { src: '/images/sponsor-shisa.jpg', alt: 'Shisa Towing & Transport' },
 ]
 
 export default function Sponsors() {

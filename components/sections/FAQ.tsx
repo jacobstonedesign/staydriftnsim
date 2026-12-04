@@ -9,7 +9,7 @@ const faqs = [
   },
   {
     q: 'How long is a session?',
-    a: 'Pay-per-session gives you 10 minutes of playtime. Private bookings and events are charged by the hour with unlimited sessions for your group during that time.',
+    a: 'Pay-per-session gives you 7 minutes of playtime. Private bookings and events are charged by the hour with unlimited sessions for your group during that time.',
   },
   {
     q: 'Can you come to our event?',
@@ -17,11 +17,11 @@ const faqs = [
   },
   {
     q: 'Is it suitable for kids?',
-    a: 'Yes, the sim is suitable for all ages and experience levels. Younger drivers are welcome with a parent or guardian nearby.',
+    a: "Yes, as long as they're tall enough to comfortably reach the pedals - around 120cm minimum. Younger drivers are welcome with a parent or guardian nearby.",
   },
   {
     q: 'What language is instruction in?',
-    a: 'Coaching is available in both English and Japanese.',
+    a: "Coaching is delivered in English, with Japanese support available too - just keep in mind it's limited to our own conversational level rather than full fluency.",
   },
   {
     q: 'Where are you based?',

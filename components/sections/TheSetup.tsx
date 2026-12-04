@@ -25,7 +25,7 @@ const items = [
   {
     title: 'Moza HGP + Hydro',
     subtitle: '6 Speed Shifter and Hydraulic Handbrake',
-    image: '/images/setup-shifter.png',
+    image: '/images/handbrake-shifter.png',
     description: 'A proper H-pattern mechanical gearbox and hydraulic handbrake &mdash; the two controls that define drift driving. Shift through gears and use the e-brake like a real car.',
     orderClass: 'sm:order-3',
   },
